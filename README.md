@@ -1,6 +1,6 @@
 # Samira's portfolio
 
-A personal portfolio built with HTML, CSS, and JavaScript. There is no framework, package installation, or build step. The copy is based on the CV supplied for this update; the two work examples are the jewellery venture and this portfolio. The artwork is made with CSS, rather than invented client screenshots.
+A personal portfolio built with HTML, CSS, and JavaScript. There is no framework, package installation, or build step. The copy is based on the CV supplied for this update; the work examples cover the jewellery venture, FB Pro Clean Ltd, Warehouse Tracker, and this portfolio. The artwork is made with CSS, rather than invented client screenshots.
 
 ## Preview on your laptop
 
@@ -14,7 +14,7 @@ Open `index.html` in a browser. For a local web preview, you can also run `pytho
 4. Commit the files to the branch currently used by GitHub Pages. For a site published from a branch, you can check it in **Settings → Pages**.
 5. Wait for the Pages deployment to finish, then visit `https://samoura070.github.io/Portfolio/` and refresh.
 
-The old `mediaQuery.css`, `profile.svg`, `languages.svg`, and `resume.pdf` are not used by this redesign. They do not need to be removed to publish the new site. The new CV button downloads `assets/Samira-Ouarssas-CV.docx`, an unchanged copy of the supplied Word CV.
+The old `mediaQuery.css`, `profile.svg`, `languages.svg`, and `resume.pdf` are not used by this redesign. They do not need to be removed to publish the new site. Both CV buttons download the supplied PDF at `assets/Samira-Ouarssas-CV.pdf`.
 
 The GitHub repository itself has not been changed by preparing these files. Its project link will show the old version until you publish the update.
 
@@ -61,5 +61,9 @@ The Journey introduction no longer has a photograph. Header links use champagne 
 The hero now uses the same primary plum #542D46 as the image frames and headings. The former dark gradient and dark fold overlay are removed; the fine curves and subtle lighter folds remain.
 
 
-On phones, What I bring is a one-card slider with previous/next arrows, swipe navigation, and three dots. The current dot is solid purple and the others hollow. It advances every second while visible, pauses during interaction or when the tab is hidden, and honours reduced motion. Desktop keeps all three columns. Without JavaScript and when printing, all skills remain available.
+On phones, What I bring is a one-card slider with previous/next arrows, swipe navigation, and three dots. The current dot is solid purple and the others hollow. It advances every two seconds while visible, pauses during interaction or when the tab is hidden, and honours reduced motion. Desktop keeps all three columns. Without JavaScript and when printing, all skills remain available.
+
+
+Development projects are grouped within Work, following the e-commerce experience. FB Pro Clean Ltd links to https://fbprocleanltd.co.uk/; Warehouse Tracker links to https://github.com/samoura070/warehouse-tracker. Both use the supplied screenshots, shown in full inside consistent purple previews, with full-size screenshot links. The existing portfolio remains the third development example. The original warehouse-tracker.png.png image is retained; the page references a copy named warehouse-tracker.png. Project descriptions avoid claims about commercial results or employer use.
+
 
